@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import lombok.*;
 
 @Data
+@Entity
+@Table(name = "usu")
 public class UsuarioEntity {
 
     @Id
